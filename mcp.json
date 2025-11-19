@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "local-db-server": {
+      "command": "node",
+      "args": [
+        "C:/Users/YourName/path/to/mcp-local-db/mcp-server.js"
+      ]
+    }
+  }
+}
